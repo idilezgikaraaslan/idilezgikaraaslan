@@ -1,7 +1,6 @@
 # About Me
 
-🔭 Hi, I’m Idil with an MSc in Astrophysics & Cosmology from the University of Padova.
-
+🔭 Hi, I’m Idil with an MSc in Astrophysics & Cosmology from the University of Padova. I'm currently working on CMB theory, data analysis, and simulations, as well as Cosmic Birefringence, as a graduate research fellow as part of the research group of Prof. Federico Nati at the University of Milano-Bicocca. I am also interested in Data Science and Machine Learning applications.
 
 
 📫 **How to reach me:**  
